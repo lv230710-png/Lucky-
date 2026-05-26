@@ -1,0 +1,22 @@
+import java.util.*;
+
+public class tech
+{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter four Number:");
+int n=sc.nextInt();
+int r=n%100;
+int v=n/100;
+int sum=r+v;
+int sq=sum*sum;
+if(n==sq){
+System.out.print("Tech Number:");
+}
+else
+{
+System.out.print("Number is not Tech Number:");
+}
+}
+}
